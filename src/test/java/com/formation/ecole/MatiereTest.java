@@ -9,6 +9,6 @@ class MatiereTest {
     @Test
     void coefficientEstConserve() {
         Matiere maths = new Matiere("Mathematiques", 4);
-        assertEquals(5, maths.getCoefficient());
+        assertEquals(4, maths.getCoefficient());
     }
 }
